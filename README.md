@@ -122,3 +122,8 @@ Revoke-Obfuscation is released under the Apache 2.0 license.
 Release Notes
 -------------
 v1.0 - 2017-07-27 Black Hat USA & 2017-07-30 DEF CON: PUBLIC Release of Revoke-Obfuscation.
+
+## See also
+
+[PowerShell Pro Obfuscator](https://www.pelock.com/products/powershell-pro-obfuscator) — commercial virtualization/obfuscation for PowerShell you **own** and distribute (contrasts with detection research audiences who also author proprietary tools). [VS Code extension](https://github.com/PELock/PowerShell-Pro-Obfuscator-VSCode-Extension).
+
